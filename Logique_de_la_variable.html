@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logique variables </title>
+  </head>
+  <body>
+    <div id="logique" class="container">
+        <div >
+                <h1> Les composants de App.jsx    </h1>
+                <h3> 1- Header </h3>
+                <h3>2-  Sidebar </h3>
+                <h3> 3- Content </h3>
+        </div>
+        <div>
+            <h1> 1- Composants Header </h1>
+            <div> 
+                <h4> Sous composants Header</h4>
+               <nav>
+                 <li>
+                    Profils
+                </li> 
+              </nav>
+            </div>
+            
+        </div>
+        <div>
+            <h1 class=" text-red "> 2- Composants Sidebar </h1>
+            <div> 
+                <h4>_____ Sous composants SideBar : </h4>
+               <nav>
+                 <li>
+                    <h5> Compétences </h5>
+                    <div>
+                        <nav> 
+                            <div>
+                                    <li> Sous composants : Front-end , Backend </li>
+                                    
+                            </div>
+                            <div>
+                                    <li> Logique variable : </li>
+                                    <p>
+                                       competences : [
+                                       {
+                                         name:"",
+                                         type:" Front-end/backend",
+                                         favoris:" ***** "
+                                       }
+                                       ]
+                                    </p>
+                            </div>
+
+                        </nav>   
+
+                    </div>
+                </li>
+                <li>
+                    
+                    <h5> Languages </h5>
+                    <div>
+                        <nav> 
+                            <div>
+                                    <li> Sous composants : Aucun </li>
+                                    
+                            </div>
+                            <div>
+                                    <li> Logique variable :  
+                                    <p>
+                                       Languages : [
+                                       {
+                                         name:"",
+                                         type:" nationale /internationnal ",
+                                       }
+                                       ]
+                                    </p>
+                                    </li>
+                            </div>
+
+                        </nav>   
+
+                    </div>
+                </li> 
+                <li>
+                    <h5> Contact </h5>
+                    <div>
+                        <nav> 
+                            <div>
+                                    <li> Sous composants : Aucun </li>
+                            </div>
+                            <div>
+                                    <li> Logique variable :  </li>
+                                    <p>
+                                       contact : [
+                                       {
+                                         name:"",
+                                         url:" ",
+                                       }
+                                       ]
+                                    </p>
+                            </div>
+
+                        </nav>   
+
+                    </div>
+                </li>
+            </nav>
+            <h4>_____ Variable store : </h4>
+            <h6> variableSidebar : {
+                    competences:[],
+                    languages:[],
+                    contact:[]
+                }
+             </h6>
+        </div>
+
+        <!-- Composants content -->
+
+         <h1 class=" text-red "> 3- Composants Content </h1>
+            <div> 
+                <h4>_____ Sous composants Content : </h4>
+               <nav>
+                 <li>
+                    <h5> Profis </h5>
+                    <div>
+                        <nav> 
+                            <div>
+                                    <li> Sous composants : Aucun </li>
+                                    
+                            </div>
+                            <div>
+                                    <li> Logique variable : </li>
+                                    <p>
+                                       
+                                       {
+                                         name:"",
+                                         url:" ",
+                                         content:" texte "
+                                       }
+                                       
+                                    </p>
+                            </div>
+
+                        </nav>   
+
+                    </div>
+                </li>
+                <li>
+                    
+                    <h5> Experiences professionnelles  </h5>
+                    <div>
+                        <nav> 
+                            <div>
+                                    <li> Sous composants : details-experiences </li>
+                                    
+                            </div>
+                            <div>
+                                    <li> Logique variable :  
+                                    <p>
+                                       
+                                       {
+                                         name:"",
+                                         url:" ",
+                                         content:[
+                                         {
+
+                                         }, {
+                                            nameEntreprise:" ",
+                                            statut:" ",
+                                            date:" date de passage",
+                                            experiencesAcquises: [liste de texte ],
+                                            typeExperiences: 'stage/emploi'
+                                         }
+                                         ]
+                                       }
+                                       
+                                    </p>
+                                    </li>
+                            </div>
+
+                        </nav>   
+
+                    </div>
+                </li> 
+                <li>
+                    <h5> Education  </h5>
+                    <div>
+                        <nav> 
+                            <div>
+                                    <li> Sous composants : details_Education </li>
+                            </div>
+                            <div>
+                                    <li> Logique variable :  </li>
+                                    <p>
+                                        {
+                                            name:"Education",
+                                            url:'logoEducation'
+
+
+                                       content : [
+                                       {
+                                         niveau:"licence, master, doctorat",
+                                         university:" ",
+                                         date:"date passage"
+                                         mention:" "
+                                       }
+                                       ]
+                                        }
+                                      
+                                    </p>
+                            </div>
+
+                        </nav>   
+
+                    </div>
+                </li>
+            </nav>
+            <h4>_____ Variable store : </h4>
+            <h6> variableContent : [
+                <br>
+                    {
+                        name:"profils"
+                        url: "logo profils"
+                        content:" loremmmmmmmmmmmmmm "
+                    } , 
+                     <br> <br>
+                     {
+                                         name:"ExperiencesPro",
+                                         url:" ",
+                                         content:[
+                                         {
+
+                                         }, {
+                                            nameEntreprise:" ",
+                                            statut:" ",
+                                            date:" date de passage",
+                                            experiencesAcquises: [liste de texte ],
+                                            typeExperiences: 'stage/emploi'
+                                         }
+                                         ]
+                                       } , <br> <br>
+                      {
+                                            name:"Education",
+                                            url:'logoEducation'
+
+
+                                       content : [
+                                       {
+                                         niveau:"licence, master, doctorat",
+                                         university:" ",
+                                         date:"date passage"
+                                         mention:" "
+                                       }
+                                       ]
+                                        }
+                
+               <br>
+                ]                
+             </h6>
+        </div>
+            
+        </div>
+        
+    </div>
+  </body>
+</html>
