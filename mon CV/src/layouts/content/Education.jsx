@@ -38,7 +38,7 @@ export default function Education({contentEdu}) {
              <div className='relative w-full h-max'>
                   <div className='flex gap-5 items-center justify-center sm:border border-none   ml-3  rounded  mb-5'>
                     {tabList.map((tab, index) => (
-                        <button className='z-0 rounded w-max text-lg font-semibold hover:bg-gray-50 hover:text-slate-700 hover:outline-none outline-none hover:ring-3 cursor-pointer focus:bg-gray-50 focus:text-slate-700 focus:outiline-none focus:ring-3    text-white bg-slate-700  px-2 py-1' 
+                        <button className={show ==0 && index==0 ?'z-0 rounded w-max text-lg font-semibold text-slate-700 outline-none  hover:ring-3 cursor-pointer bg-slate-100 text-slate-700 ring-3  px-2 py-1':"z-0 rounded w-max text-lg font-semibold hover:bg-gray-50 hover:text-slate-700 hover:outline-none  hover:ring-3 cursor-pointer focus:bg-gray-50 focus:text-slate-700 focus:outiline-none focus:ring-3    text-white bg-slate-700  px-2 py-1" } 
                         key={index} ref={index ===0? btnRef: null } 
                         onClick={() => setshow(index)}
                         > 

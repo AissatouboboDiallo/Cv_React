@@ -14,7 +14,7 @@ export default function Contact() {
           if(contact.value ==="github.com/AissatouboboDiallo" ) {
             return <li key={index} className='text-md font-sans my-2 flex gap-5 items-center  text-slate-700 font-semibold ' >
             <img src={contact.url} alt=""  className='w-[15px] h-[15px] ' />
-              <a href={`https://${contact.value}`} className='hover:text-slate-900 underline'> {contact.value} </a>           
+              <a href={`https://${contact.value}`} className='hover:text-slate-900 underline' target='_blank' > {contact.value} </a>           
            </li>
           }
           if(contact.value ==="aissatoubobo094@gmail.com" ) {

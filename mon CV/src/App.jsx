@@ -12,8 +12,8 @@ function App() {
   console.log(listeVarSide);
 
   return (
-    <div className='h-screen w-full bg-amber-200 border flex flex-col '>
-   
+    <div className='h-screen w-full bg-amber-200 border flex flex-col lg:w-max '>
+      
       <Header> </Header>
 
      <main className='flex-grow sm:flex '>
